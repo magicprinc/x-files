@@ -1,12 +1,14 @@
 Лучший шрифт для кода и терминала на сегодня — это **JetBrains Mono Nerd Font** (сам сижу именно на нём; *Но это не точно). 
-→ берёт эталонную читаемость оригинального JetBrains Mono — с увеличенной высотой строчных букв, сочными лигатурами и мгновенно различимыми 0/O и 1/l/I 
-→ добавляет поверх тысячи встроенных иконок из пака Nerd Fonts. 
-⇒ в терминале, status bars, редакторах - прямо из коробки работают значки веток Git, папок, языков и окружений без единого битого квадратика.
 
-🔥 JETBRAINS MONO NERD FONT (база для кода и терминала)
-	-> Скачать Nerd-сборку: https://www.nerdfonts.com/font-downloads
-	-> Прямой архив GitHub: https://github.com/ryanoasis/nerd-fonts/releases/latest/download/JetBrainsMono.zip
-	-> Оригинал JetBrains:  https://www.jetbrains.com/lp/mono/
+- берёт эталонную читаемость оригинального JetBrains Mono — с увеличенной высотой строчных букв, сочными лигатурами и мгновенно различимыми 0/O и 1/l/I
+- добавляет поверх тысячи встроенных иконок из пака Nerd Fonts.
+- в терминале, status bars, редакторах - прямо из коробки работают значки веток Git, папок, языков и окружений без единого битого квадратика.
+
+## 🔥 JETBRAINS MONO NERD FONT (база для кода и терминала)
+
+- Скачать Nerd-сборку: <https://www.nerdfonts.com/font-downloads>
+- Прямой архив GitHub: <https://github.com/ryanoasis/nerd-fonts/releases/latest/download/JetBrainsMono.zip>
+- Оригинал JetBrains: <https://www.jetbrains.com/lp/mono/>
 
 
 😭 Но есть одна проблема: моноширинный шрифт хорош в редакторе кода, а для обычных интерфейсов, диалогов, форм и кнопок он слишком широкий. При этом после JetBrains Mono смотреть на приевшиеся дефолтные Inter и Roboto уже скучно — хочется такого же кайфа и характера. 
