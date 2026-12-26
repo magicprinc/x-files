@@ -1,3 +1,7 @@
+# Мои любимые шрифты для кода, интерфейсов и чтения
+
+[English version](fonts_en.md)
+
 Лучший шрифт для кода и терминала на сегодня — это **JetBrains Mono Nerd Font** (сам сижу именно на нём; *Но это не точно). 
 
 - берёт эталонную читаемость оригинального JetBrains Mono — с увеличенной высотой строчных букв, сочными лигатурами и мгновенно различимыми 0/O и 1/l/I
@@ -19,36 +23,63 @@ TOP 3 пропорциональных шрифтов для UI, которые 
 --------------------------------------------------------------------
 Буквально пропорциональный брат-близнец лучших кодовых шрифтов. Огромные просветы, сочные квадратно-скруглённые овалы, идеальная читаемость в мелких окнах и награждённая кириллица (реально получил приз!). Фишка: прямо на сайте перед скачиванием можно под себя настроить форму букв a, g, i, l, 0 и собрать свой кастомный архив (для личного использования — бесплатно).
 
-	-> Покрутить настройки: https://input.djr.com/preview/
-	-> Скачать архив:       https://input.djr.com/download/
-
-
+- Покрутить настройки: <https://input.djr.com/preview/>
+- Скачать архив: <https://input.djr.com/download/>
 2️⃣ IBM PLEX SANS — универсальный король в продакшен
 --------------------------------------------------------------------
 Полностью открытый (Open Source) и невероятно породистый шрифт. Снаружи строгая техничная геометрия с прямыми вертикальными боками букв (очень близко по вайбу к JetBrains Mono), внутри — тёплая живая пластика, от которой не устаёшь даже за 10 часов у экрана. Любая форма или меню с ним сразу выглядят как интерфейс дорогого прибора, а не очередной шаблон.
 
-	-> Google Fonts:        https://fonts.google.com/specimen/IBM+Plex+Sans
-	-> Свежие релизы:       https://github.com/ibm/plex
-
-
+- Google Fonts: <https://fonts.google.com/specimen/IBM+Plex+Sans>
+- Свежие релизы: <https://github.com/ibm/plex>
 3️⃣ GEIST SANS — дерзкий современный минимализм от Vercel
 --------------------------------------------------------------------
 Шрифт, который буквально вырос в паре с моноширинным Geist Mono. Если хочется кристальной резкости на Retina/4K, свежего вайба в духе Linear и Vercel и чуть большей остроты, чем у Inter — это он. Бесплатный, открытый и уже с полноценной кириллицей.
 
-	-> Витрина и тест:      https://vercel.com/font
-	-> Google Fonts:        https://fonts.google.com/specimen/Geist
-	-> Репозиторий:         https://github.com/vercel/geist-font
-
-
+- Витрина и тест: <https://vercel.com/font>
+- Google Fonts: <https://fonts.google.com/specimen/Geist>
+- Репозиторий: <https://github.com/vercel/geist-font>
 TL;DR: в редакторе и консоли → JetBrains Mono Nerd Font, 
 для максимального кайфа в диалогах кастомный → Input Sans;
 если нужен безотказный открытый боец в коммерческий прод → IBM Plex Sans. 
 К дефолтному Roboto после такой связки возвращаться не тянет 💯!
 
+## Мои прежние фавориты
+
+### Inter
+
+Универсальный шрифт для интерфейсов. Высокие строчные буквы легко читать даже мелким кеглем. Хорош для плотных таблиц, форм и настроек: когда на экране и так много всего, шрифт не перетягивает внимание.
+
+- [Официальный сайт и загрузка](https://rsms.me/inter/)
+
+### Roboto
+
+Знакомый шрифт из Android и Material Design. Чёткие формы, но текст не выглядит сухим. Брал бы его для админки или мобильного интерфейса, который должен сразу ощущаться привычным.
+
+- [Google Fonts](https://fonts.google.com/specimen/Roboto)
+
+### Bookerly
+
+Шрифт с засечками, который Amazon сделал для Kindle. Это выбор для длинных текстов: страницы с ним больше похожи на книгу, чем на интерфейс. Лучше всего попробовать прямо в Kindle.
+
+- [О шрифте у Amazon](https://www.aboutamazon.eu/news/innovation/a-look-back-at-10-years-of-the-amazon-kindle)
+
+### Cascadia Code PL
+
+Моноширинный шрифт Microsoft для кода и Windows Terminal. Есть лигатуры для операторов вроде `=>`, а вариант PL добавляет символы Powerline для оформления командной строки. Хорош, если нужны именно эти символы, а не весь набор Nerd Fonts.
+
+- [Сборки Microsoft на GitHub](https://github.com/microsoft/cascadia-code/releases)
+
+### Consolas
+
+Классический моноширинный шрифт Microsoft: спокойный, компактный и без лишних украшений. Выручает, когда надо быстро настроить редактор на другой Windows-машине и не хочется ставить дополнительные шрифты.
+
+- [Microsoft Learn](https://learn.microsoft.com/en-us/typography/font-list/consolas)
+
 ## Silent Letters
 
-Tired of wrestling with English pronunciation, jiiwonlee made **Silent Letters**, a font that fades the letters you write but don’t say. The rest stay at full contrast. In *knight*, the **k** and **gh** fade. In *psychology*, the first **p** is silent, and **ch** sounds like **k**. Try *through*, *receipt*, or *colonel* to see how far English spelling can stray from the way words sound.
+Устав бороться с английским произношением, jiiwonlee сделал **Silent Letters**. Шрифт приглушает буквы, которые мы пишем, но не произносим. Остальные остаются контрастными. В *knight* бледнеют **k** и **gh**. В *psychology* первая **p** не читается, а **ch** звучит как **k**. Попробуй *through*, *receipt* или *colonel*: сразу видно, как далеко английское написание может уйти от звучания.
 
-It’s a neat visual aid if you’re learning English or just enjoy its quirks. The letters are still there when you copy the text, and the font doesn’t catch every word.
+Наглядная штука для тех, кто учит английский или любит его странности. При копировании все буквы остаются в тексте. Шрифт распознаёт не каждое слово.
 
-[Try it online or download the font](https://studio.jiiwon.com/silent-letters/) · [The creator’s original post and video demo](https://x.com/jiiwonlee/status/2136326227397091613)
+- [Попробовать онлайн или скачать шрифт](https://studio.jiiwon.com/silent-letters/)
+- [Оригинальный пост автора и видео](https://x.com/jiiwonlee/status/2136326227397091613)
