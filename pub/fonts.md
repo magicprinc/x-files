@@ -42,3 +42,11 @@ TL;DR: в редакторе и консоли → JetBrains Mono Nerd Font,
 для максимального кайфа в диалогах кастомный → Input Sans;
 если нужен безотказный открытый боец в коммерческий прод → IBM Plex Sans. 
 К дефолтному Roboto после такой связки возвращаться не тянет 💯!
+
+## Silent Letters
+
+Tired of wrestling with English pronunciation, jiiwonlee made **Silent Letters**, a font that fades the letters you write but don’t say. The rest stay at full contrast. In *knight*, the **k** and **gh** fade. In *psychology*, the first **p** is silent, and **ch** sounds like **k**. Try *through*, *receipt*, or *colonel* to see how far English spelling can stray from the way words sound.
+
+It’s a neat visual aid if you’re learning English or just enjoy its quirks. The letters are still there when you copy the text, and the font doesn’t catch every word.
+
+[Try it online or download the font](https://studio.jiiwon.com/silent-letters/) · [The creator’s original post and video demo](https://x.com/jiiwonlee/status/2136326227397091613)
